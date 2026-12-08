@@ -85,6 +85,7 @@
 - [Ledger Nano](https://www.ledger.com/) - A hardware wallet for securely storing altcoins.
 - [Trust Wallet](https://trustwallet.com/) - A mobile wallet supporting multiple blockchains and altcoins.
 - [Coinomi](https://www.coinomi.com/) - A wallet for securely storing multiple altcoins.
+- [IMBA Wallet](https://imbawallet.com/) - A multi-chain wallet supporting USDT (TRC-20/TON), TON, and BTC with instant virtual Visa/Mastercard cards (Apple Pay/Google Pay), 150+ country travel eSIMs, and Telegram Mini App access.
 
 ## Block Explorers
 
