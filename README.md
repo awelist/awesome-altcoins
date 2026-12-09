@@ -100,6 +100,7 @@
 - [TradingView](https://www.tradingview.com/) - A popular charting and analysis platform for altcoins.
 - [CoinMarketCal](https://coinmarketcal.com/) - A calendar for tracking important events and updates for altcoins.
 - [CryptoCompare](https://www.cryptocompare.com/) - A platform for comparing cryptocurrency prices and data.
+- [XMRList Monero Tools](https://xmrlist.com/tools) - Free Monero (XMR) utilities with live data, including a public remote node list, network fees, a transaction checker and a payment QR generator.
 
 ## Mining
 
