@@ -114,6 +114,7 @@
 - [A Survey of Altcoins: An Overview of Different Cryptocurrencies](https://arxiv.org/abs/1807.08572) - A comprehensive survey of various altcoins and their characteristics.
 - [Comparative Analysis of Ethereum and Alternative Smart Contract Platforms](https://arxiv.org/abs/2001.05987) - A paper comparing Ethereum with alternative smart contract platforms.
 - [Security Issues in Altcoins: A Study](https://arxiv.org/abs/1901.05040) - A study on security vulnerabilities in altcoins.
+- [The UMIQO Blockchain](https://umiqo.technology/whitepaper.pdf) - Technical whitepaper on UMIQ transfers, transaction authorization, block finality, and the UVM execution model.
 
 ## Learning Resources
 
