@@ -1,18 +1,20 @@
-# Awesome Altcoins [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Altcoins
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-> A curated list of awesome resources, tools, wallets, block explorers, and communities for altcoins (cryptocurrencies other than Bitcoin). This list covers a wide range of popular and emerging altcoins, providing resources for research, trading, and development.
 
-## Contents
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
 
 - [General Resources](#general-resources)
 - [Major Altcoins](#major-altcoins)
+  - [Ethereum (ETH)](#ethereum-eth)
+  - [Cardano (ADA)](#cardano-ada)
+  - [Solana (SOL)](#solana-sol)
+  - [Polkadot (DOT)](#polkadot-dot)
+  - [Avalanche (AVAX)](#avalanche-avax)
+  - [Chainlink (LINK)](#chainlink-link)
+  - [Binance Smart Chain (BSC)](#binance-smart-chain-bsc)
 - [Exchanges and Trading](#exchanges-and-trading)
 - [Wallets](#wallets)
 - [Block Explorers](#block-explorers)
@@ -23,6 +25,8 @@
 - [Community](#community)
 - [Contribute](#contribute)
 - [License](#license)
+
+> A curated list of awesome resources, tools, wallets, block explorers, and communities for altcoins (cryptocurrencies other than Bitcoin). This list covers a wide range of popular and emerging altcoins, providing resources for research, trading, and development.
 
 ## General Resources
 
@@ -35,36 +39,43 @@
 ## Major Altcoins
 
 ### Ethereum (ETH)
+
 - [Ethereum.org](https://ethereum.org/) - The official website for the Ethereum blockchain.
 - [Etherscan](https://etherscan.io/) - A popular block explorer for Ethereum.
 - [MetaMask](https://metamask.io/) - A browser extension wallet for Ethereum and ERC-20 tokens.
 
 ### Cardano (ADA)
+
 - [Cardano.org](https://www.cardano.org/) - The official website for Cardano.
 - [Cardano Explorer](https://explorer.cardano.org/) - The official block explorer for Cardano.
 - [Daedalus Wallet](https://daedaluswallet.io/) - A secure wallet for Cardano.
 
 ### Solana (SOL)
+
 - [Solana.com](https://solana.com/) - The official website for Solana.
 - [Solscan](https://solscan.io/) - A block explorer for Solana.
 - [Phantom Wallet](https://phantom.app/) - A popular Solana wallet.
 
 ### Polkadot (DOT)
+
 - [Polkadot.network](https://polkadot.network/) - The official website for Polkadot.
 - [Polkascan](https://polkascan.io/) - A block explorer for the Polkadot network.
 - [Polkadot.js Wallet](https://polkadot.js.org/apps/#/explorer) - A wallet and explorer for Polkadot.
 
 ### Avalanche (AVAX)
+
 - [Avalanche.io](https://avax.network/) - The official website for Avalanche.
 - [SnowTrace](https://snowtrace.io/) - A block explorer for Avalanche.
 - [Core Wallet](https://core.app/) - An official wallet for Avalanche.
 
 ### Chainlink (LINK)
+
 - [Chainlink Official](https://chain.link/) - The official website for Chainlink.
 - [LinkPool](https://www.linkpool.io/) - A community-driven project for Chainlink.
 - [Chainlink Explorer](https://feeds.chain.link/) - A block explorer for Chainlink data feeds.
 
 ### Binance Smart Chain (BSC)
+
 - [BscScan](https://bscscan.com/) - A block explorer for Binance Smart Chain.
 - [Trust Wallet](https://trustwallet.com/) - A popular wallet supporting Binance Smart Chain and altcoins.
 - [PancakeSwap](https://pancakeswap.finance/) - A decentralized exchange (DEX) on Binance Smart Chain.
